@@ -33,11 +33,11 @@ Problèmes rencontrés :
 
 # TP N°3 – Des agents outillés
 
-> Quel risque prenez-vous en ouvrant ainsi un dépôt cloné ?
+> Quel risque prenez-vous en ouvrant ainsi un dépôt cloné ? Qui a écrit .mcp.json ? Que lance Claude Code quand vous l’approuvez ?
 
 > Vos trois relevés de /context (avant connexion, après connexion, après les coups joués) :
 
-> Combien d’outils ajoutent ces serveurs ? De combien le total de /context bouge-t-il ? Pourquoi si peu ?
+> Combien d’outils ajoutent ces serveurs ? De combien /context bouge-t-il ? Pourquoi si peu ? Relisez dans le cours sur les MCP quels éléments Claude Code charge à la connexion.
 
 > Quels outils a-t-il appelés ? Que lui renvoie browser_snapshot ?
 
@@ -163,7 +163,7 @@ Problèmes rencontrés :
 
 # TP N°11 – Des compétences spécifiques
 
-> Comment s’est comporté le modèle dans ses estimations ? Les couleurs ont-elles été respectées ou dénaturées ?
+> Après le LLM, puis après le script, combien de textes restent sous 4,5:1 ? Le LLM et le script ont-ils respecté les couleurs ou les ont-ils dénaturées (écart ΔE) ?
 
 > Claude a-t-il invoqué votre skill de lui-même ? Qu’avez-vous gagné avec la skill par rapport à la partie 1 ? Quelles actions avez-vous dû autoriser ?
 
