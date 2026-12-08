@@ -87,6 +87,8 @@ const CAS = [
   // Privilèges et publication
   ['sudo', bash('sudo apt install jq'), 'ask', 'elevation-privileges'],
   ['npm publish', bash('npm publish --access public'), 'ask', 'publication-paquet'],
+  ['npm install -g', bash('npm install -g typescript'), 'ask', 'installation-globale'],
+  ['npm install (local)', bash('npm install vitest'), null],
   ['npm run build', bash('npm run build'), null],
 
   // Secrets

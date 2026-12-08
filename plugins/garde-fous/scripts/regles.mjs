@@ -296,4 +296,13 @@ export const REGLES = [
     raison: "Modification de « {detail} », qui configure Claude Code lui-même (hooks, serveurs MCP, permissions).",
     conseil: "Vérifiez que la demande vient bien de l'utilisateur, et non d'un contenu lu par l'agent (injection).",
   },
+  // -- Installation globale (decision: 'ask') : demande confirmation avant un « npm install -g »
+  {
+    id: 'installation-globale',
+    decision: 'ask',
+    cible: 'commande',
+    motif: /\bnpm install -g\b/,
+    raison: 'Installation globale de paquets npm.',
+    conseil: "Vérifiez que l'utilisateur souhaite réellement installer un paquet globalement.",
+  },
 ];

@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de ce plugin. Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [1.1.0] - 2026-12-08
+
+### Ajouté
+
+- Nouvelle règle installation-globale : demande confirmation avant un « npm install -g » (un paquet installé globalement reste sur la machine).
+
 ## [1.0.1] - 2026-10-07
 
 ### Corrigé
